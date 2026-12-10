@@ -18,7 +18,7 @@
     "node-zip": "1.1.1",
     "passport": "0.7.0",
     "promise": "8.3.0",
-    "ws": "8.21.3",
+    "ws": "8.23.0",
     "xmldoc": "3.0.0"
   },
   "devDependencies": {
